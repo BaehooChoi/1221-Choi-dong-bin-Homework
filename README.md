@@ -5,7 +5,7 @@
 카드를 꾹 눌러 손으로 끌어 옮길 수 있습니다.
 
 - 배포 주소: https://elegant-brigadeiros-43f544.netlify.app
-- 저장소: https://github.com/BaehooChoi/261221-Homework
+- 저장소: https://github.com/BaehooChoi/1221-Choi-dong-bin-Homework
 - 구성: `index.html` 한 파일 + Supabase (로그인·DB, RLS로 본인 카드만 접근)
 - 배포: Netlify Drop → 계정 연결(claim) → Public 전환
 
